@@ -1,0 +1,12 @@
+# Compiled binaries
+main
+basic_task_manager
+
+# Debug files
+*.dSYM/
+
+# VS Code settings
+.vscode/
+
+# Runtime data
+tasks.txt
